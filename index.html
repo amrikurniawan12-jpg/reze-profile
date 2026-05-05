@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>REZE MY BINI GWE</title>
+    <title>REZE MY BINI GWE - Profile</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,6 +13,16 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <nav class="navbar" aria-label="Navigasi utama">
+      <div class="navbar-content">
+        <a class="navbar-brand" href="index.html">REZE</a>
+        <div class="navbar-links">
+          <a href="index.html" class="nav-link active">Profile</a>
+          <a href="gallery.html" class="nav-link">Gallery</a>
+          <a href="story.html" class="nav-link">Story</a>
+        </div>
+      </div>
+    </nav>
     <header class="hero" id="home">
       <div class="hero-media">
         <img
@@ -26,11 +36,21 @@
       <div class="hero-aura" aria-hidden="true"></div>
 
       <div class="hero-shell">
-        <nav class="topbar" aria-label="Navigasi utama">
-          <a class="brand" href="#home">REZE</a>
+        <div class="profile-container">
+          <img
+            src="images/reze (45).jfif"
+            alt="Reze Profile"
+            class="profile-image"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <nav class="topbar" aria-label="Navigasi internal">
+          <a class="brand" href="index.html">REZE</a>
           <div class="topbar-links">
-            <a href="#gallery">Gallery</a>
-            <a href="#story">Storytelling</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="story.html">Storytelling</a>
           </div>
         </nav>
 
@@ -44,8 +64,8 @@
             </p>
             <p class="hero-note">Diliat aja woi jangan jadi karbit ya</p>
             <div class="hero-actions">
-              <a class="button primary" href="#gallery">Lihat Gallery</a>
-              <a class="button secondary" href="#story">Isi Storytelling</a>
+              <a class="button primary" href="gallery.html">Lihat Gallery</a>
+              <a class="button secondary" href="story.html">Isi Storytelling</a>
             </div>
           </div>
 
@@ -156,241 +176,24 @@
   </div>
 </section>
 
-        <section class="gallery-section" id="gallery">
-          <div class="section-heading">
-            <p class="section-tag">Visual Collection</p>
-            <h2>Gallery Reze</h2>
-            <p class="section-text">
-              Kumpulan gambar yang menampilkan berbagai sisi dari Reze, dari
-              ekspresi tenang, cantik hingga aura yang mematikan.
-            </p>
-          </div>
-
-          <div
-            class="gallery-grid"
-            id="galleryGrid"
-            aria-label="Galeri foto Reze"
-          ></div>
-
-          <div class="gallery-actions">
-            <p class="gallery-meta" id="galleryMeta">
-              Menampilkan 0 dari 40 gambar
-            </p>
-            <button
-              class="button secondary load-more"
-              id="loadMoreButton"
-              type="button"
-              aria-controls="galleryGrid"
-            >
-              Load More
-            </button>
-          </div>
-        </section>
-
-        <section class="storytelling" id="story" aria-labelledby="story-title">
-          <div class="section-heading left">
-            <p class="section-tag">Readable Storytelling</p>
-            <h2 id="story-title">Cerita Reze</h2>
-            <p class="section-text">
-              Pindah tab untuk membaca bagian tertentu, lalu tekan tombol untuk
-              membuka isi lengkapnya(informasi berdasarkan pengetahuan saya sendiri jadi mungkin jika ada yang kurang maaf ).
-            </p>
-          </div>
-
-          <div
-            class="story-tabs"
-            role="tablist"
-            aria-label="Tab storytelling Reze"
-          >
-            <button
-              class="story-tab is-active"
-              id="tab-personality"
-              type="button"
-              role="tab"
-              aria-selected="true"
-              aria-controls="panel-personality"
-              data-tab-target="panel-personality"
-            >
-              Personality
-            </button>
-            <button
-              class="story-tab"
-              id="tab-kemampuan"
-              type="button"
-              role="tab"
-              aria-selected="false"
-              aria-controls="panel-kemampuan"
-              data-tab-target="panel-kemampuan"
-            >
-              Kemampuan
-            </button>
-            <button
-              class="story-tab"
-              id="tab-latar"
-              type="button"
-              role="tab"
-              aria-selected="false"
-              aria-controls="panel-latar"
-              data-tab-target="panel-latar"
-            >
-              Latar Belakang
-            </button>
-          </div>
-
-          <div class="story-panels">
-            <section
-              class="story-card story-panel is-active"
-              id="panel-personality"
-              role="tabpanel"
-              aria-labelledby="tab-personality"
-            >
-              <h3>Personality</h3>
-              <div class="story-body">
-                <p>
-                  Saat pertama kali diperkenalkan, Reze awalnya tampak sebagai
-                  gadis yang baik dan lembut yang langsung menyukai Denji tak
-                  lama setelah bertemu dengannya. Ia terlihat antusias saat
-                  minum kopi bersama Denji di kafe tempat ia bekerja, tertawa
-                  mendengar leluconnya, dan tidak segan untuk mendekat serta
-                  bersikap mesra dengannya.
-                </p>
-                <div class="story-more" aria-hidden="true">
-                  <p>
-                    Reze juga digambarkan sebagai sosok yang suka menggoda,
-                    terkadang mengolok-olok Denji, seperti saat ia melihat Denji
-                    memaksakan diri minum kopi dan menyebutnya "anak kecil". Di
-                    sisi lain, ia juga tampak simpatik dan peduli pada kehidupan
-                    Denji yang tidak pernah merasakan masa sekolah yang normal.
-                  </p>
-                  <p>
-                    Belakangan, terungkap bahwa banyak sikap lembut dan reaksi
-                    tulusnya hanyalah bagian dari kedok, hasil pelatihan militer
-                    keras yang dijalaninya sejak usia dini. Namun, Reze tetap
-                    menunjukkan belas kasihan kepada Denji di luar misinya,
-                    bahkan sengaja tertinggal dari kereta demi kembali ke kafe
-                    untuk menemuinya lagi.
-                  </p>
-                  <p>
-                    Meskipun awalnya tampak memanipulasi Denji, Reze sedikit
-                    banyak membalas perasaannya dan berempati padanya karena
-                    mereka sama-sama tidak pernah merasakan kehidupan sekolah
-                    yang wajar. Ia juga tampaknya tidak menikmati menyakiti
-                    orang lain dan lebih memilih menghindarinya jika tidak
-                    benar-benar diperlukan untuk misinya.
-                  </p>
-                </div>
-              </div>
-              <button class="story-toggle" type="button" aria-expanded="false">
-                Read More
-              </button>
-            </section>
-
-            <section
-              class="story-card story-panel"
-              id="panel-kemampuan"
-              role="tabpanel"
-              aria-labelledby="tab-kemampuan"
-              hidden
-            >
-              <h3>Kemampuan</h3>
-              <div class="story-body">
-                <p>
-                  Kemampuan fisik Reze sudah sangat berbahaya bahkan dalam wujud
-                  manusianya. Ia memiliki kekuatan, kecepatan, dan daya tahan
-                  yang meningkat, mampu mematahkan lengan lawan, mencekiknya
-                  hingga tewas, memotong pergelangan tangan Denji dengan satu
-                  tebasan, bahkan menyerang sebelum target sempat bereaksi.
-                </p>
-                <div class="story-more" aria-hidden="true">
-                  <p>
-                    Sebagai Bomb Hybrid, Reze dapat bertransformasi dengan
-                    menarik pin di lehernya lalu meledakkan dirinya sendiri. Ia
-                    juga dapat meninggalkan tubuh umpan untuk mengalihkan
-                    perhatian lawan, sementara tubuh tanpa kepala itu tetap bisa
-                    berfungsi sebagai bom. Dalam bentuk ini, Reze jauh lebih
-                    tahan banting dan mampu menahan ledakannya sendiri tanpa
-                    kerusakan.
-                  </p>
-                  <p>
-                    Ledakan yang diciptakan Reze cukup kuat untuk menghancurkan
-                    kendaraan, bangunan, dan jalan aspal. Ia juga dapat
-                    melepaskan ledakan dari lengan dan kakinya untuk
-                    meningkatkan kekuatan fisik, kecepatan gerak, mobilitas di
-                    udara, dan serangan jarak jauh melalui percikan ledakan yang
-                    mematikan.
-                  </p>
-                  <p>
-                    Selain ledakan instan, Reze juga dapat mengubah bagian
-                    tubuhnya menjadi bom atau torpedo untuk memperkuat serangan.
-                    Sebagai hibrida, ia bisa memulihkan diri dengan darah,
-                    menumbuhkan kembali anggota tubuh yang hilang, dan nyaris
-                    mustahil dibunuh selama pemicu transformasinya masih bisa
-                    diaktifkan.
-                  </p>
-                </div>
-              </div>
-              <button class="story-toggle" type="button" aria-expanded="false">
-                Read More
-              </button>
-            </section>
-
-            <section
-              class="story-card story-panel"
-              id="panel-latar"
-              role="tabpanel"
-              aria-labelledby="tab-latar"
-              hidden
-            >
-              <h3>Latar Belakang</h3>
-              <div class="story-body">
-                <p>
-                  Dalam wujud manusia, Reze tampil seperti gadis muda bertubuh
-                  ramping dengan rambut ungu sebahu dan mata hijau zamrud. Saat
-                  menyamar sebagai warga sipil, ia memakai choker untuk
-                  menyembunyikan pin granat di lehernya, yang digunakan untuk
-                  bertransformasi.
-                </p>
-                <div class="story-more" aria-hidden="true">
-                  <p>
-                    Penampilannya berubah sesuai situasi, mulai dari kemeja
-                    longgar dan ransel, pakaian santai saat bersama Denji,
-                    celemek saat bekerja di kafe Crossroads, hingga busana yang
-                    lebih formal saat bertarung melawan Denji dan Public Safety.
-                    Semua detail itu membuat penyamarannya terasa meyakinkan.
-                  </p>
-                  <p>
-                    Dalam bentuk Bomb Hybrid, transformasi Reze menyerupai bom
-                    atom dengan detail sumbu, dinamit, gigi tajam, dan siluet
-                    yang agresif. Kontras antara penampilan manusiawinya dan
-                    bentuk hibridanya menjadi salah satu daya tarik visual
-                    paling kuat dari karakter Reze.
-                  </p>
-                </div>
-              </div>
-              <button class="story-toggle" type="button" aria-expanded="false">
-                Read More
-              </button>
-            </section>
-          </div>
-        </section>
       </main>
     </div>
 
-    <div class="modal" id="imageModal" aria-hidden="true">
-      <div class="modal-backdrop" data-close="true"></div>
-      <div
-        class="modal-content"
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="modalTitle"
-      >
-        <button class="modal-close" type="button" aria-label="Tutup popup">
-          &times;
-        </button>
-        <img id="modalImage" src="" alt="" />
-        <h3 id="modalTitle">Reze</h3>
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="https://wa.me/6282370740374" target="_blank" rel="noopener noreferrer">WhatsApp: 0823-7074-0374</a></li>
+            <li><a href="https://instagram.com/AMRI_TUNGGUKIRIS" target="_blank" rel="noopener noreferrer">Instagram: @AMRI_TUNGGUKIRIS</a></li>
+            <li><a href="https://tiktok.com/@ryy_egg" target="_blank" rel="noopener noreferrer">TikTok: @ryy_egg</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <p>&copy; 2026 Reze My Bini Gweh. All rights reserved.</p>
+        </div>
       </div>
-    </div>
+    </footer>
 
     <script src="script.js"></script>
   </body>

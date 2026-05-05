@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REZE MY BINI GWE - Gallery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar" aria-label="Navigasi utama">
+      <div class="navbar-content">
+        <a class="navbar-brand" href="index.html">REZE</a>
+        <div class="navbar-links">
+          <a href="index.html" class="nav-link">Profile</a>
+          <a href="gallery.html" class="nav-link active">Gallery</a>
+          <a href="story.html" class="nav-link">Story</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="page-shell">
+      <main>
+        <section class="gallery-section" id="gallery">
+          <div class="section-heading">
+            <p class="section-tag">Visual Collection</p>
+            <h2>Gallery Reze</h2>
+            <p class="section-text">
+              Kumpulan gambar yang menampilkan berbagai sisi dari Reze, dari
+              ekspresi tenang, cantik hingga aura yang mematikan.
+            </p>
+          </div>
+
+          <div
+            class="gallery-grid"
+            id="galleryGrid"
+            aria-label="Galeri foto Reze"
+          ></div>
+
+          <div class="gallery-actions">
+            <p class="gallery-meta" id="galleryMeta">
+              Menampilkan 0 dari 40 gambar
+            </p>
+            <button
+              class="button secondary load-more"
+              id="loadMoreButton"
+              type="button"
+              aria-controls="galleryGrid"
+            >
+              Load More
+            </button>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="modal" id="imageModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close="true"></div>
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button class="modal-close" type="button" aria-label="Tutup popup">
+          &times;
+        </button>
+        <img id="modalImage" src="" alt="" />
+        <h3 id="modalTitle">Reze</h3>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <ul>
+            <li>
+              <a
+                href="https://wa.me/6282370740374"
+                target="_blank"
+                rel="noopener noreferrer"
+                >WhatsApp: 0823-7074-0374</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://instagram.com/AMRI_TUNGGUKIRIS"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram: @AMRI_TUNGGUKIRIS</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://tiktok.com/@ryy_egg"
+                target="_blank"
+                rel="noopener noreferrer"
+                >TikTok: @ryy_egg</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <p>&copy; 2026 Reze My Bini Gweh. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
